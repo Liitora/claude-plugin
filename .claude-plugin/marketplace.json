@@ -1,0 +1,17 @@
+{
+  "name": "liitora",
+  "owner": {
+    "name": "Liitora",
+    "email": "support@liitora.com"
+  },
+  "metadata": {
+    "description": "The Liitora plugin for Claude."
+  },
+  "plugins": [
+    {
+      "name": "liitora",
+      "source": "./",
+      "description": "Ask Claude to connect your business systems. Claude builds and tests the workflow in Liitora, you or a colleague approve it, and Liitora runs it on its own."
+    }
+  ]
+}
