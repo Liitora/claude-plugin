@@ -11,6 +11,9 @@
   "repository": "https://github.com/Liitora/claude-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://liitora.com/docs/trust/privacy-policy/",
+  "termsOfServiceUrl": "https://liitora.com/docs/trust/terms-of-service/",
+  "supportUrl": "https://liitora.com/docs/",
+  "documentationUrl": "https://liitora.com/docs/how-to/connect-claude-or-chatgpt/",
   "keywords": [
     "integration",
     "automation",
