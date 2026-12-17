@@ -1,0 +1,22 @@
+{
+  "name": "liitora",
+  "version": "1.0.0",
+  "description": "Ask Claude to connect your business systems. Claude builds and tests the workflow in Liitora, you or a colleague approve it, and Liitora runs it on its own.",
+  "author": {
+    "name": "Liitora",
+    "email": "support@liitora.com",
+    "url": "https://liitora.com"
+  },
+  "homepage": "https://liitora.com/docs/how-to/connect-claude-or-chatgpt/",
+  "repository": "https://github.com/Liitora/claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://liitora.com/docs/trust/privacy-policy/",
+  "keywords": [
+    "integration",
+    "automation",
+    "workflows",
+    "mcp",
+    "business systems"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
