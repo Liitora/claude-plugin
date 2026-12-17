@@ -9,7 +9,7 @@ Liitora runs automations (workflows) between business systems, such as a web sho
 
 ## First time
 
-1. The Liitora tools need a sign-in. If they ask for one, tell the user to sign in with their Liitora account when Claude opens the Liitora page (in Claude Code, through `/mcp`). They need a Liitora account: sign-up is at https://liitora.com.
+1. The Liitora tools need a sign-in. If they ask for one, tell the user to sign in with their Liitora account when Claude opens the Liitora page. They need a Liitora account: sign-up is at https://liitora.com.
 2. Call `ping` to check the connection works.
 
 ## A new integration

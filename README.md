@@ -4,25 +4,16 @@ Ask Claude to connect your business systems. Claude builds and tests the workflo
 
 This plugin adds the Liitora MCP server (`https://mcp.liitora.com/mcp`) and a short skill that helps Claude start. Claude never sees your passwords or API keys, and it can't approve a workflow.
 
-## Install
+## Getting started
 
-In Claude Code:
-
-```
-/plugin marketplace add Liitora/claude-plugin
-/plugin install liitora@liitora
-```
-
-Then run `/mcp`, choose `liitora` and sign in with your Liitora account. You need a Liitora account: sign up at [liitora.com](https://liitora.com).
+Add the Liitora plugin from the Claude directory. The first time Claude uses a Liitora tool, it asks you to sign in with your Liitora account. You need a Liitora account: sign up at [liitora.com](https://liitora.com).
 
 In Claude.ai you can also add Liitora as a connector: see [Connect Claude or ChatGPT](https://liitora.com/docs/how-to/connect-claude-or-chatgpt/).
 
 ## What's inside
 
-| Path | What it is |
-|---|---|
-| `.mcp.json` | The Liitora MCP server |
-| `skills/get-started/` | How Claude starts with Liitora |
+- The Liitora MCP server, so Claude can build, test and look into workflows in your Liitora company.
+- A short skill that tells Claude how to start with Liitora.
 
 ## Support and privacy
 
