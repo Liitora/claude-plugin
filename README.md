@@ -26,7 +26,7 @@ The plugin connects Claude to the Liitora MCP server. Claude works as you, in yo
 
 **Send data to other systems**
 - Run a workflow as a test, and test a connection. These calls reach the system the connection points to.
-- Retry a failed run from a step, or replay items that were set aside. These run the approved workflow again, so it can send data to your business systems again, for example create an invoice or send an email.
+- Retry a run from a step, or replay items that were set aside. These run the approved workflow again, so it can send data to your business systems again, for example create an invoice or send an email.
 - Activate a workflow, but only when an admin in your company has allowed Claude to do that. By default a person approves and activates every workflow, and Claude can't approve one.
 
 **Delete or stop**
